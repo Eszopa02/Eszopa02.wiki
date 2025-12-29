@@ -3,7 +3,7 @@
 ***
 ## Castle Library Quake Map
 
-![Castle Library Level Image](https://lh3.googleusercontent.com/sitesv/AAzXCkdzmPr49VL5GdvdZJsYlGBkMuRj2UBf7MB2raC07fAWRBbrfv3zmVtySdUjeLDH_upbAfVKX7lfXuPsfDle85OYLavvvBzI9FIzYilsF_WjV7358LFJMH3Zl103pteewbPl6oPzKS0ZBOjpoiqv7oshfJPrYNNMU2X30hb8Bd2m4YDTpWcKuoC49JO_VHEmZIinS38Rdarlzf-4bjvCPwzyEglE6L11DcFT0V4=w1280)
+![Castle Library Level Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Castle%20Library%20Level.png)
 
 Castle Library is a competitive multiplayer Quake level for two to four players. The map takes place in a forgotten floor of a castle that was once used as a library.
 
