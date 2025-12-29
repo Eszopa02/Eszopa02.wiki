@@ -27,6 +27,17 @@ Castle Library is a competitive multiplayer Quake level for two to four players.
 
 
 ***
+# Narrative Design
+
+![Too Bright Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Too%20Bright%20Narrative.png)
+
+"Too Bright" is an interactive game created in Bitsy, exploring the effects of light pollution in cities. LED lights are a contributor to the creation of light pollution.
+
+* [Github Repository](https://github.com/Eszopa02/Too-Bright)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/too-bright?authuser=0)
+* [Game](https://on-an-adventure.itch.io/too-bright)
+
+***
 # 3D Modeling
 
 ![Potion Shop 3D Model](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Potion%20Shop%203D%20Model.png)
