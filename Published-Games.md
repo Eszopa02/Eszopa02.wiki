@@ -63,3 +63,24 @@ A delay happens after every 5 seconds, before the timer restarts.
 
 * [Github Repository](https://github.com/Eszopa02/Reborn)
 * [Game](https://on-an-adventure.itch.io/rebirth)
+
+## PINBALL MASTER FLIPPER
+
+![PINBALL MASTER FLIPPER Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Pinball%20Master%20Flipper%20Image.png)
+
+The gameplay is traditional Arcade pinball that takes advantage of the digital medium. Your goal is to get the highest score possible, with the help of different gameplay modes and score multipliers that will dynamically occur as you play. The trick to gain the most points? Play in the most unconventional way possible.
+
+* [Github Repository](https://github.com/ReviveZygarde/2D-PINBALL-Protoype)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/pinball-master-flipper?authuser=0)
+* [Video](https://www.youtube.com/watch?v=gDbp_QmlrPs)
+* [Game](https://andrewp-fun.itch.io/pinball-master-flipper)
+
+## The Other Side
+
+![The Other Side Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/The%20Other%20Side%20Image.png)
+
+The Other Side is a 2D Platformer game where you battle your mental health demons. 
+
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/the-other-side?authuser=0)
+* [Game](https://seacomet.itch.io/the-other-side)
+
