@@ -29,6 +29,19 @@ Castle Library is a competitive multiplayer Quake level for two to four players.
 ***
 # Narrative Design
 
+## Heartsick for Poppies
+
+![Heartsick for Poppies Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Heartsick%20For%20Poppies%20Narrative.png)
+
+Heartsick for Poppies is an interactive narrative game created in Twine. The game tells the story of what it’s like to immigrate to a country at a young age, struggling with which country you identify with - the country you were born in or the country you were raised in. Trying to deny your nationality and then the realization of how much you miss your country. The game's purpose is to have players feel the frustration of what it’s like to feel like you’re divided in two and the longing to go back. I hope to achieve a sense of immersion with interactive elements and text to explain the story behind each scene. The game will be split up into different stages, addressing the different emotions at different ages of the narrator’s life.
+
+* [Github Repository](https://github.com/Eszopa02/Heartsick-For-Poppies)
+* [Project Wiki](https://github.com/Eszopa02/Heartsick-For-Poppies/wiki)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/heartsick-for-poppies?authuser=0)
+* [Game](https://on-an-adventure.itch.io/heartsick-for-poppies)
+
+## Too Bright
+
 ![Too Bright Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Too%20Bright%20Narrative.png)
 
 "Too Bright" is an interactive game created in Bitsy, exploring the effects of light pollution in cities. LED lights are a contributor to the creation of light pollution.
