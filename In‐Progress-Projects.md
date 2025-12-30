@@ -20,6 +20,16 @@ Coral Colonies is an ocean exploration game taking place in a coral reef. Swim a
 * [Project Board](https://github.com/users/Eszopa02/projects/2)
 * [Project Wiki](https://github.com/Eszopa02/Day-At-The-Apothecary/wiki)
 
+## No Life In Sight
+
+![No Life In Sight Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/No%20Life%20In%20Sight%20Image.png)
+
+Desert Survival Game - Take Care of the Yucca Moths and Plants
+
+* [Github Repository](https://github.com/Eszopa02/No-Life-In-Sight)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/no-life-in-sight?authuser=0)
+
+
 ## MF Game
 
 MF Game is a visual novel dating simulator taking place in a monster prison where the player is tasked with creating alliances to escape the facility with their companions.
