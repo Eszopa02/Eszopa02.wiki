@@ -1,9 +1,13 @@
+
+
 ## Pack Tactics
 
 ![Pack Tactics Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Pack%20Tactics%20Icon%20v.2.png)
 
 You're desperate for cash, to grow your reputation, and redeem yourself from past mistakes when you hear of a Fixer who's looking for a crew for a bank heist. 
 The security around the place isn't ideal, but the payout is worth taking the risk for you. 
+
+Game was submitted to the [Pawz n' Clawz Game Jam](https://itch.io/jam/pawz-n-clawz-jam/rate/3706352)
 
 * [Github Repository V.1](https://github.com/Eszopa02/Pack-Tactics)
 * [Github Repository V.2](https://github.com/Eszopa02/Pack-Tactics-v.2)
