@@ -28,6 +28,7 @@ Desert Survival Game - Take Care of the Yucca Moths and Plants
 
 * [Github Repository](https://github.com/Eszopa02/No-Life-In-Sight)
 * [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/no-life-in-sight?authuser=0)
+* [Video](https://www.youtube.com/watch?v=IbfdR5JvX8E)
 
 
 ## MF Game
