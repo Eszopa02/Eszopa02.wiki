@@ -1,5 +1,26 @@
 # Completed Levels
 
+## Coral Colonies
+
+![Coral Colonies Level](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Coral%20Colonies%20Level.png)
+
+Coral Colonies is an ocean exploration game taking place in a coral reef. Swim around the level and take photos of the ocean life.
+
+* [Github Repository](https://github.com/Eszopa02/Coral-Colonies)
+* [Project Board](https://github.com/users/Eszopa02/projects/8)
+* [Project Wiki](https://github.com/Eszopa02/Coral-Colonies/wiki)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/coral-colonies?authuser=0)
+* [Videos](https://www.youtube.com/watch?v=DUKyDkaOtk8&list=PLT30zVnlmZBnePlnVWZd3htljq0fe2ypb)
+
+## Day At The Apothecary
+
+![Day At The Apothecary Level](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Day%20At%20The%20Apothecary%20Level.png)
+
+"Day At The Apothecary" is an open world game where you play as a potioneer brewing potions for the towns inhabitants.
+
+* [Github Repository](https://github.com/Eszopa02/Day-At-The-Apothecary)
+* [Project Board](https://github.com/users/Eszopa02/projects/2)
+* [Project Wiki](https://github.com/Eszopa02/Day-At-The-Apothecary/wiki)
 ## Codename RUST
 
 ![Codename Rust Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Codename%20Rust%20Image.png)
