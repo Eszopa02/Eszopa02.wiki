@@ -18,6 +18,26 @@ Game was submitted to the [Secret Santa Jam 2025](https://itch.io/jam/secret-san
 * [Videos](https://www.youtube.com/watch?v=ggx8Th1kMig&list=PLT30zVnlmZBk_HQ9A4jwITXFEsrMlLw_U)
 * [Game](https://on-an-adventure.itch.io/malware-meowdown)
 
+## RougeDot
+
+* [Game](https://syphorce.itch.io/roguedot-v0-2)
+
+## Debts & Dragons
+
+![Debts & Dragons Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Intro.png)
+
+Debts & Dragons is a trading simulator where every choice matters. Play as a merchant newly arrived in a foreign land, who becomes inadvertently indebted to a dangerous and powerful dragon. While the lands may be unfamiliar, commerce remains the same: Buy when supply is high and demand is low; sell when supply is low and demand is high. Profit. Repeat.  An easy path to riches. Or not.
+
+Trade goods between several unique towns, each with their own unique economies. Time is not your ally, as the dragon could demand repayment at any time. You must satisfy their desire to build a treasure hoard, lest you become the target of their ire and fire.
+
+Game was submitted to the Ludum Dare Jam
+
+* [Github Repository](https://github.com/East-Indie-Trading-Company/LDJAM-Project)
+* [Project Board](https://github.com/orgs/East-Indie-Trading-Company/projects/1)
+* [Portfolio](https://sites.google.com/view/szopa-portfolio/projects/debts-dragons?authuser=0)
+* [Video](https://www.youtube.com/watch?v=HRYn7SiZ5lA&list=PLT30zVnlmZBkKAAg1dzdFR2v8jRbefK6E)
+* [Game](https://indiegameacademy.itch.io/debts-and-dragons)
+
 ## Pack Tactics
 
 ![Pack Tactics Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Pack%20Tactics%20Icon%20v.2.png)
