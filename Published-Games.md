@@ -1,4 +1,22 @@
+## Malware Meowdown
 
+![Malware Meowdown Image](https://github.com/Eszopa02/Eszopa02/blob/main/Github%20Images/Malware%20Meowdown%20Image.png)
+
+It's the year 2002, and your clunky, beige desktop tower is under attack!
+
+You are the last line of defence: a tiny pixel cat trapped inside the operating system. 
+
+Your mission is simple: Purge the Pop-Ups.
+
+Leap and shoot your way through a 2D landscape made of floating files, and use your double jump to reach tactical vantage points. Once you have the perfect angle, take control of the mighty Mouse Cursor! 
+
+Do you have the nine lives it takes to clean the hard drive?
+
+Game was submitted to the [Secret Santa Jam 2025](https://itch.io/jam/secret-santa-2025/rate/4115883)
+
+* [Github Repository](https://github.com/Eszopa02/Malware-Meowdown)
+* [Videos](https://www.youtube.com/watch?v=ggx8Th1kMig&list=PLT30zVnlmZBk_HQ9A4jwITXFEsrMlLw_U)
+* [Game](https://on-an-adventure.itch.io/malware-meowdown)
 
 ## Pack Tactics
 
